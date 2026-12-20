@@ -1,7 +1,7 @@
 package com.joysistvi.s01.activity;
 
 public class HelloWorld_Activity {
-    public static void main(String[] args) { // main method
+    public static void main(String[] args) { // Main method
         System.out.println("Hello, World!");
     }
 }

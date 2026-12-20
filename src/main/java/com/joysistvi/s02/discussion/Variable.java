@@ -18,6 +18,6 @@ public class Variable {
     }
 }
 /*
-    main method -> psvm + tab
+    Main method -> psvm + tab
     print statement -> sout + tab
  */

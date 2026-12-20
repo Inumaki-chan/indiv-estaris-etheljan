@@ -29,7 +29,7 @@ public class AgeCategorizer_Activity {
             System.out.println("Invalid Age");
             System.out.println("=========================================");
 
-            // return ends the main method immediately,
+            // return ends the Main method immediately,
             // so the categorizing code below will NOT run
             return;
         }
